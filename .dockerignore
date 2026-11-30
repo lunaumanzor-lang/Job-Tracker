@@ -1,0 +1,23 @@
+.git
+.github
+.venv
+.vscode
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secretos: nunca deben entrar en la imagen
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+
+# Bases de datos locales
+*.db
+*.sqlite
+
+# No hace falta dentro de la imagen
+tests/
+Dockerfile
+.dockerignore
